@@ -1,0 +1,63 @@
+/* nền */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3a5f, #4a90e2);
+}
+/* container */
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* box */
+.auth-box {
+    background: #fff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+/* tiêu đề */
+.auth-box h2 {
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+/* input */
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+.auth-box input:focus {
+    border-color: #4a90e2;
+}
+/* button */
+.auth-box button {
+    width: 100%;
+    padding: 10px;
+    background: #1e3a5f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.auth-box button:hover {
+    background: #4a90e2;
+}
+/* link chuyển */
+.switch {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.switch a {
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: bold;
+}

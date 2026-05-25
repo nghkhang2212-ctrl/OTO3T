@@ -1,0 +1,1068 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/layout.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Web Bán Oto 3T</title>
+    <link rel="stylesheet" href="style/Múaxe.css" />
+    <!-- InstanceEndEditable -->
+    <link rel="stylesheet" href="style/layout.css">
+    <script src="script/Go.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="container nav-bar">
+                <div class="logo"><img src="image/lOgO.png" height="100px" width="100px"><span class = "name-TH">OTO 3T</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Trang chủ</a></li>
+                        <li><a href="Muaxe.html">Mua xe</a></li>
+                        <li><a href="Lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="Login.html" class="btn-login">Đăng nhập</a>
+                    <a href="Register.html" class="btn-post">Đăng ký</a>
+                </div>
+            </div>
+        </header>
+<!-- InstanceBeginEditable name="head" -->
+        <div class="filter-section container">
+    <div class="container filter-group">
+        <select id="filterBrand" onchange="applyFilters()">
+            <optcontainerion value="all">Tất cả hãng xe</option>
+            <option value="FORD">Ford</option>
+            <option value="HONDA">Honda</option>
+            <option value="HYUNDAI">Hyundai</option>
+            <option value="KIA">Kia</option>
+            <option value="MITSUBISHI">Mitsubishi</option>
+            <option value="TOYOTA">Toyota</option>
+            <option value="VINFAST">Vinfast</option>
+        </select>
+        <select id="filterPrice" onchange="applyFilters()">
+            <option value="all">Tất cả mức giá</option>
+            <option value="under500">Dưới 500 triệu</option>
+            <option value="500-1000">500 triệu - 1 tỷ</option>
+            <option value="over1000">Trên 1 tỷ</option>
+        </select>
+        <select id="filterFuel" onchange="applyFilters()">
+            <option value="all">Tất cả nhiên liệu</option>
+            <option value="Xăng">Xăng</option>
+            <option value="Dầu">Dầu</option>
+            <option value="Điện">Điện</option>
+        </select>
+    </div>
+</div>
+<main class="container">
+    <!-- FORD -->
+    <h2 class="section-title">FORD</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford Escape(606,000,000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford Escape</h3>
+                <p class="price">606.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford Everest(1.545.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford Everest</h3>
+                <p class="price">1.545.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu diesel</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford Explorer(2.099.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford Explorer</h3>
+                <p class="price">2.099.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford F-150(3.400.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford F-150</h3>
+                <p class="price">3.400.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford Mushtang Mach E(1.699.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford Mushtang Mach E</h3>
+                <p class="price">1.699.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ford Ranger(1.068.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford Ranger</h3>
+                <p class="price">1.068.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu diesel</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+          </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/ford-ecosport(800.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford-ecosport</h3>
+                <p class="price">800.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/ford-territory(954.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ford-territory</h3>
+                <p class="price">954.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Ranger Raptor(1.299.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Ranger Raptor</h3>
+                <p class="price">1.299.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Tourneo Custom(1,069,000,000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Tourneo Custom</h3>
+                <p class="price">1.069.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu diesel</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/ford/Transit(907.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Transit</h3>
+                <p class="price">907.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu diesel</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+    </div>
+    <!-- HONDA -->
+    <h2 class="section-title">HONDA</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/Accord(1.319.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Accord</h3>
+                <p class="price">1.319.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+          </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/Amaze(799.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Amaze</h3>
+                <p class="price">799.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/Brio-G(454.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Brio-G</h3>
+                <p class="price">454.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/BR-V(629.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>BR-V</h3>
+                <p class="price">629.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/CITY(569.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>CITY</h3>
+                <p class="price">569.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/CIVIC TYPE R(2.999.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>CIVIC TYPE R</h3>
+                <p class="price">2.999.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/CIVIC(789.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>CIVIC</h3>
+                <p class="price">789.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/Honda-Jazz(717.000.000đ).png" alt="car" />
+                </div>
+            <div class="car-info">
+                <h3>Honda-Jazz</h3>
+                <p class="price">717.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/HR-V(699.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>HR-V</h3>
+                <p class="price">699.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/Honda/Insight Touring(1.370.000.000đ).png" alt="car" />
+            </div>
+            <div class="car-info">
+                <h3>Insight Touring</h3>
+                <p class="price">1.370.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+  </div>
+	<!--hyundai-->
+	<h2 class="section-title">HYUNDAI</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Accent(569.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Accent</h3>
+                <p class="price">569.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		        <div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Azera Design(2.080.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Azera</h3>
+                <p class="price">2.080.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+          <div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Creta(715.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Creta</h3>
+                <p class="price">715.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Custin(974.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+            <h3>Hyundai Custin</h3>
+                <p class="price">974.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Elantra(769.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Elantra</h3>
+                <p class="price">769.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Grand i10(455.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Grand i10</h3>
+                <p class="price">455.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Grandeur(696.000.000đ).png" alt="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Grandeur</h3>
+                <p class="price">696.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+			<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Kona(862.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Kona</h3>
+                <p class="price">862.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Stargazer(599.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Stargazer</h3>
+                <p class="price">599.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/hyundai/Hyundai Venue(539.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Hyundai Venue</h3>
+                <p class="price">539.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+  </div>
+		<!--Kia-->
+    <h2 class="section-title">KIA</h2>
+    <div class="car-grid">
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/Kia Cadenza(489.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Kia Cadenza</h3>
+                <p class="price">489.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/KIA CARENS(599.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>KIA CARENS</h3>
+                <p class="price">599.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/KIA CARNIVAL(1.299.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>KIA CARNIVAL</h3>
+                <p class="price">1.299.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/Kia K9(1.100.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Kia K9</h3>
+                <p class="price">1.100.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/Kia Morning(424.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Kia Morning</h3>
+                <p class="price">424.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/Kia Rio Sedan(510.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Kia Rio Sedan</h3>
+                <p class="price">510.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/KIA SELTOS(599.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>KIA SELTOS</h3>
+                <p class="price">599.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/Kia Soluto MT(386.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Kia Soluto MT</h3>
+                <p class="price">386.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/KIA SONET(519.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>KIA SONET</h3>
+                <p class="price">519.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+				<div class="car-card">
+            <div class="car-img">
+                <img src="image/kia/KIA SPORTAGE(779.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>KIA SPORTAGE</h3>
+                <p class="price">779.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div></div>
+		<!--Mitsubishi-->
+    <h2 class="section-title">MITSUBISHI</h2>
+    <div class="car-grid">
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Destinator Premium(739.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Destinator Premium</h3>
+                <p class="price">739.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Destinator Ultimate(808.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Destinator Ultimate</h3>
+                <p class="price">808.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Attrage 2025(380.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi Attrage</h3>
+                <p class="price">380.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Eclipse Cross(595.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi Eclipse Cross</h3>
+                <p class="price">595.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Mirage(350.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi Mirage</h3>
+                <p class="price">350.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Pajero Sport Diesel 4x2 AT(1.130.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi PSD</h3>
+                <p class="price">1.130.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu Diesel</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Xforce 2025(599.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi Xforce</h3>
+                <p class="price">599.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi XForce Premium(680.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi XForce Premium</h3>
+                <p class="price">680.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/Mitsubishi/Mitsubishi Xpander Eco 2025(598.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Mitsubishi Xpander Eco</h3>
+                <p class="price">598.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div></div>
+		<!--Toyota-->
+    <h2 class="section-title">TOYOTA</h2>
+    <div class="car-grid">
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/AVANZA PREMIO 1.5 MT(558,000,000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>AVANZA PREMIO</h3>
+                <p class="price">558.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/CAMRY 2.0Q(1,220,000,000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>CAMRY</h3>
+                <p class="price">1.220.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/COROLLA CROSS 1.8HV(955,000,000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>COROLLA CROSS</h3>
+                <p class="price">955.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/HILUX 2.4G 4X4 MT(668,000,000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>HILUX</h3>
+                <p class="price">668.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/Toyota Avalon(2.900.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Toyota Avalon</h3>
+                <p class="price">2.900.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/Toyota Camry(1.530.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Toyota Camry</h3>
+                <p class="price">1.530.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/Toyota Corolla Altis(860.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Toyota Corolla Altis</h3>
+                <p class="price">860.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/TOYOTA RAIZE(498,000,000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>TOYOTA RAIZE</h3>
+                <p class="price">498.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/Toyota Vios E-MT(458.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Toyota Vios E-MT</h3>
+                <p class="price">458.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+				<div class="car-card">
+            <div class="car-img">
+                <img src="image/toyota/Toyota Yaris(788.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Toyota Yaris</h3>
+                <p class="price">788.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div></div>
+		<!--Vinfast-->
+    <h2 class="section-title">VINFAST</h2>
+    <div class="car-grid">
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/Herio Green(479.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Herio Green</h3>
+                <p class="price">479.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/Minio Green( 269.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Minio Green</h3>
+                <p class="price">269.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/Nerio Green(668.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>Nerio Green</h3>
+                <p class="price">668.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VF3 PLUS(315.00.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VF3 PLUS</h3>
+                <p class="price">315.000.000 đ</p>
+                <div class="specs">
+                    <span>Dầu</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast President(5.175.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VinFast President</h3>
+                <p class="price">5.175.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast VF 5 Plus(529.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VinFast VF 5 Plus</h3>
+                <p class="price">529.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast VF 6(745.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VinFast VF 6</h3>
+                <p class="price">745.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast VF 7(799.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VinFast VF 7</h3>
+                <p class="price">799.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+		<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast VF 8(1.094.000.000đ).png" alt ="car" />
+
+			</div>
+            <div class="car-info">
+                <h3>VinFast VF 8</h3>
+                <p class="price">1.094.000.000 đ</p>
+                <div class="specs">
+                    <span>Điện</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+				<div class="car-card">
+            <div class="car-img">
+                <img src="image/vinfast/VinFast VF 9 Plus (1.699.000.000đ).png" alt ="car" />
+			</div>
+            <div class="car-info">
+                <h3>VinFast VF 9 Plus</h3>
+                <p class="price">1.699.000.000 đ</p>
+                <div class="specs">
+                    <span>Xăng</span>
+                </div>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div></div>
+        </div>
+</main>
+<div id="buyModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 class="modal-header">ĐĂNG KÝ NHẬN BÁO GIÁ</h2>
+        <p id="selectedCarName"></p>
+        <form id="buyForm" action="https://formspree.io/f/xjglperr" method="post">
+            <div class="form-control">
+                <input type="text" name="Fullname" placeholder="Họ và tên của bạn" required />
+            </div>
+            <div class="form-control">
+                <input type="tel" name="Phone" placeholder="Số điện thoại" required />
+            </div>
+            <div class="form-control">
+                <select name="Payment">
+                    <option value="Trả góp">Trả góp</option>
+                    <option value="Thanh toán 100%">Thanh toán 100%</option>
+                </select>
+            </div>
+            <div class="form-control">
+                <textarea name="Note" placeholder="Ghi chú thêm (thời gian gọi lại...)"></textarea>
+            </div>
+            <button type="submit" class="btn-submit-form">GỬI YÊU CẦU NGAY</button>
+        </form>
+    </div>
+</div>
+  <script src="script/Muahang.js" type="text/javascript"></script>
+    <script src="script/Timkiem.js" type="text/javascript"></script>
+<!-- InstanceEndEditable -->
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Thông tin về chúng tôi</h3>
+                    <p>Sàn giao dịch mua bán ô tô uy tín hàng đầu Vũng Tàu.</p>
+                </div>
+                <div>
+                    <h3>Liên kết</h3>
+                    <ul>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Hotline</h3>
+                    <p>1900 367 000</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 OTO 3T. Thiết kế website : Nhóm 3
+            </div>
+        </div>
+    </footer>
+<script>
+    // Lấy tất cả các link trong menu
+    const navLinks = document.querySelectorAll('nav ul li a');
+    // Lấy địa chỉ URL hiện tại
+    const currentUrl = window.location.href;
+    navLinks.forEach(link=> {
+        // Nếu link của thẻ a trùng với URL hiện tại
+        if (link.href === currentUrl) {
+            // Xóa hết active ở các thẻ khác nếu có
+            navLinks.forEach(l => l.classList.remove('active'));
+            // Thêm active vào thẻ hiện tại
+            link.classList.add('active');
+        }
+    });
+</script>
+<!-- InstanceBeginEditable name="EditRegion3" -->
+
+<!-- InstanceEndEditable -->
+</body>
+<!-- InstanceEnd --></html>
